@@ -1,7 +1,6 @@
 
 # FinanceMe DevOps Project 01 🚀
 
-![Preview](Assets/preview_image.png)
 ![Preview](./Assets/FinanceMe_architecture_diagram.png)
 ![Preview](architecture_diagrams/FinanceMe_Flow_Diagram.png)
 
